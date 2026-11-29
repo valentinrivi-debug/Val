@@ -371,7 +371,9 @@ volume, de fréquence, d'intensité). Origine de sa philosophie santé + long te
 0. **Stratégie stories (29/11)** : Val a perdu 6-7 athlètes en 2 mois et ne fait presque plus
    de stories. Plan proposé : routine 7 jours (quotidien, sondage, preuve, Q/R, perf athlètes,
    prépa ATHX, vente COACHING), relance en DM de chaque réponse, places annoncées. Raisons des
-   départs à demander à Val (rétention ≠ acquisition).
+   départs (Val) : budget, changement d'objectif, difficulté à suivre la programmation.
+   Pistes : pause au lieu d'arrêt, prog adaptée au temps réel dispo dès le bilan, stories qui
+   répondent à ces 3 objections (Noelia 4→3 séances, bloc pivot).
 
 1. **Analyser la vidéo record (poignet bench)** : elle est dans le dossier Drive CLAUDE
    mais fait 58 Mo. Il faut une version < 10 Mo + le texte du script, puis en faire la

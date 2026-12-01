@@ -309,6 +309,10 @@ volume, de fréquence, d'intensité). Origine de sa philosophie santé + long te
 
 ## Déjà produit ou publié (ne pas refaire)
 
+- Carrousel tweet « adaptation hédonique » (écrit le 01/12, `content/carrousels/`), 1er d'une
+  série psycho/socio (autres sujets proposés : biais du survivant, effet nouveau départ pour
+  mi-décembre, Dunning-Kruger, aversion à la perte, coût irrécupérable, Goodhart, paradoxe du choix…).
+
 - Carrousel « Je vérifie juste que… » (écrit le 01/12, format repris d'un autre créateur :
   même photo sur 8 slides, étiquette blanche « Je vérifie juste que » + une phrase « tu sais
   que… » qui change). Val a refusé le carrousel imposteur pour ce soir-là. Clones du 27/11

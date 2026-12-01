@@ -1,0 +1,14 @@
+# Carrousel tweet — L'adaptation hédonique (écrit le 01/12/2026)
+Famille : Concept / Mental Model. S2 travaillée comme 2e hook (double affichage).
+
+S1 : Ton dernier record t'a rendu heureux combien de temps ? / Deux jours ? Une semaine ?
+S2 : Tu peux ajouter 50 kg à ton total sans être plus satisfait qu'avant. / Les psychologues ont même un nom pour ça.
+S3 : L'adaptation hédonique. / Ton cerveau s'habitue à tout ce qui est bon. Ce qui était exceptionnel devient normal.
+S4 : En 1978, des chercheurs ont suivi des gagnants du loto. / Quelques mois plus tard, ils n'étaient pas beaucoup plus heureux que les autres.
+S5 : Ton premier 100 kg au squat, c'était un rêve. / Aujourd'hui, c'est une série d'échauffement.
+S6 : Alors tu cours après le chiffre suivant. / Et chaque record te satisfait un peu moins longtemps que le précédent.
+S7 : C'est souvent là qu'on se blesse, ou qu'on décroche. / Quand le seul plaisir qui reste, c'est le max.
+S8 : Il y a un plaisir qui s'use beaucoup moins vite : celui du processus. / Une séance bien construite. Une technique qui s'affine. Une semaine tenue malgré tout.
+S9 : Chaque semaine, note une chose qui s'est mieux passée. / Pas forcément un chiffre.
+S10 : Un record, ça se fête deux jours. / Aimer s'entraîner, ça dure toute une carrière.
+Question en commentaire : Ton dernier record, il t'a rendu heureux combien de temps ?

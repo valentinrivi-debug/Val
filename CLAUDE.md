@@ -309,6 +309,11 @@ volume, de fréquence, d'intensité). Origine de sa philosophie santé + long te
 
 ## Déjà produit ou publié (ne pas refaire)
 
+- Carrousel « Je vérifie juste que… » (écrit le 01/12, format repris d'un autre créateur :
+  même photo sur 8 slides, étiquette blanche « Je vérifie juste que » + une phrase « tu sais
+  que… » qui change). Val a refusé le carrousel imposteur pour ce soir-là. Clones du 27/11
+  publiés : stats à récupérer.
+
 - Thread tweet "la discipline, un mot trop utilisé" (écrit le 24/11, angle validé par Val) :
   la discipline = conséquence d'un bon système (organisation, clarté, plaisir), pas une
   vertu morale ni de la volonté pure ; mal comprise elle devient rigidité. Chute : "Être

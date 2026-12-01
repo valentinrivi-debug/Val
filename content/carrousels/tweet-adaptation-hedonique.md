@@ -8,7 +8,7 @@ S4 : En 1978, des chercheurs ont suivi des gagnants du loto. / Quelques mois plu
 S5 : Ton premier 100 kg au squat, c'était un rêve. / Aujourd'hui, c'est une série d'échauffement.
 S6 : Alors tu cours après le chiffre suivant. / Et chaque record te satisfait un peu moins longtemps que le précédent.
 S7 : Le problème, c'est que la plupart de tes séances ne sont pas des records. / Si ton plaisir ne vient que du max, tu passes l'essentiel de ton temps à attendre le suivant.
-S8 : Il y a un plaisir qui s'use beaucoup moins vite : celui du processus. / Parce qu'il ne dépend pas d'un chiffre. Il se renouvelle à chaque séance.
+S8 : Il y a un plaisir qui s'use beaucoup moins vite : celui du processus. / À condition de remarquer ce qui va bien, au lieu de le tenir pour acquis.
 S9 : Chaque semaine, note une chose qui s'est mieux passée. / Pas forcément un chiffre.
 S10 : Un record, ça se fête deux jours. / Aimer s'entraîner, ça dure toute une carrière.
 Question en commentaire : Ton dernier record, il t'a rendu heureux combien de temps ?

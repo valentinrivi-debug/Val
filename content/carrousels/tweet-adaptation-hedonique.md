@@ -7,7 +7,7 @@ S3 : L'adaptation hédonique. / Ton cerveau s'habitue à tout ce qui est bon. Ce
 S4 : En 1978, des chercheurs ont suivi des gagnants du loto. / Quelques mois plus tard, ils n'étaient pas beaucoup plus heureux que les autres.
 S5 : Ton premier 100 kg au squat, c'était un rêve. / Aujourd'hui, c'est une série d'échauffement.
 S6 : Alors tu cours après le chiffre suivant. / Et chaque record te satisfait un peu moins longtemps que le précédent.
-S7 : C'est souvent là qu'on se blesse, ou qu'on décroche. / Quand le seul plaisir qui reste, c'est le max.
+S7 : Le problème, c'est que la plupart de tes séances ne sont pas des records. / Si ton plaisir ne vient que du max, tu passes l'essentiel de ton temps à attendre le suivant.
 S8 : Il y a un plaisir qui s'use beaucoup moins vite : celui du processus. / Une séance bien construite. Une technique qui s'affine. Une semaine tenue malgré tout.
 S9 : Chaque semaine, note une chose qui s'est mieux passée. / Pas forcément un chiffre.
 S10 : Un record, ça se fête deux jours. / Aimer s'entraîner, ça dure toute une carrière.

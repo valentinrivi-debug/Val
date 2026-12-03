@@ -209,6 +209,18 @@ Taper : on retire des séries mais on garde l'intensité, sinon elle se décondi
 Script Yap green screen écrit le 18/11 (hook "4 BENCHS PAR SEMAINE. AUCUN N'A LE MÊME
 RÔLE."). Accord pour la nommer : OK.
 
+**Matteo** (accord pour le nommer) : grosses douleurs de dos (sorte de hernie), incapable de
+deadlifter en tradi. Réhab autour des fonctions du dos : anti-extension, anti-flexion, rotation,
+gainage général. Passage tradi → sumo (moins d'extension lombaire au départ, positions plus
+faciles à tenir, morphologie adaptée au sumo). Aujourd'hui : 2 deadlifts sumo/semaine tolérés,
+**220 kg**, plus grosse barre depuis le début du suivi. Très impliqué. Principal : cluster qui
+mène à un single en fin de bloc (bloc du 220 : S1 10x1 à 180, S2 8x1 à 195, S3 220 avec gros
+jumps). Secondaire : 3x3 + iso-yielding (positions de gainage). Pas encore de tradi ni de RDL
+barre ; hinge via crossbody RDL haltère (hinge + rotation + neutralité). Réhab/préhab : BSS lourd
+top set + back-off (déficit de force entre les jambes), side bend poulie, Copenhagen plank iso
+(adducteurs, car 2 sumos/semaine), iso + dynamique. + un exercice spécifique avec les kinés
+(détails à venir de Val). Réel « analyse d'athlète » prévu le 03/12.
+
 **Val lui-même** : blessure au dos sur un deadlift (surcharge sacrum/lombaire), plus
 d'un an à un an et demi pour revenir, causée par une progression trop rapide (trop de
 volume, de fréquence, d'intensité). Origine de sa philosophie santé + long terme.

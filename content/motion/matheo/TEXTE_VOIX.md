@@ -8,7 +8,7 @@ Hook texte à l'écran (0 à 3 s) : IL NE POUVAIT PLUS DEADLIFTER. 4 MOIS PLUS T
 
 3. LE DOS : « De mon côté, j'ai ajouté le travail des fonctions de son dos : résister quand on veut le cambrer, l'arrondir ou le tourner. »
 
-4. SUMO : « Puis on l'a fait passer du tradi au sumo. En sumo, il part moins cambré, il tient beaucoup mieux ses positions, et franchement, il est fait pour ça. »
+4. SUMO : « Puis on l'a fait passer du tradi au sumo. En sumo, il part le buste plus droit, avec beaucoup moins de flexion dans le bas du dos. Il tient mieux ses positions, et franchement, il est fait pour ça. »
 
 5. SA SEMAINE : « Il a deux séances. La principale, en singles : dix singles à 180 en semaine 1, huit à 195 en semaine 2, et en semaine 3, on fait de gros sauts jusqu'à un single à 220. La secondaire, en 3 séries de 3, avec des isométries où il doit tenir la position sous la charge. »
 

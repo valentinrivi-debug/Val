@@ -52,7 +52,7 @@ au-dessus de Val.
 | I06_ANTI_FLEXION.png | **ANTI-FLEXION** | « l'arrondir » |
 | I07_ANTI_ROTATION.png | **ANTI-ROTATION** | « le tourner » |
 | I08_GAINAGE.png | **GAINAGE** | fin de la phrase « …ou le tourner. » (0,8 s) |
-| I09_TRADI_SUMO.png | TRADI → **SUMO** · MOINS D'EXTENSION LOMBAIRE AU DÉPART | « du tradi au sumo » |
+| I09_TRADI_SUMO.png | TRADI → **SUMO** · MOINS DE FLEXION LOMBAIRE AU DÉPART | « du tradi au sumo » |
 | I10a_PRINCIPAL_S1.png | DEADLIFT PRINCIPAL · S1 10×1 @ 180 | « dix singles à 180 » |
 | I10b_PRINCIPAL_S2.png | + S2 8×1 @ 195 | « huit à 195 » |
 | I10c_PRINCIPAL_S3.png | + S3 1×1 @ **220** | « un single à 220 » |

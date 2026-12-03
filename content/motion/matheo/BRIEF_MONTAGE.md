@@ -58,7 +58,7 @@ au-dessus de Val.
 | I10c_PRINCIPAL_S3.png | + S3 1×1 @ **220** | « un single à 220 » |
 | I11_SECONDAIRE.png | DEADLIFT SECONDAIRE · 3×3 + **ISO-YIELDING** | « La secondaire » |
 | I12_CROSSBODY_RDL.png | CROSSBODY RDL **HALTÈRE** | « RDL à un bras » |
-| I13_BSS.png | SPLIT SQUAT BULGARE · **TOP SET + BACK-OFF** | « split squat lourd » |
+| I13_BSS.png | SPLIT SQUAT · **TOP SET + BACK-OFF** | « split squat lourd » |
 | I14_SIDE_BEND.png | SIDE BEND **POULIE** | « gainage latéral » |
 | I15_COPENHAGEN.png | COPENHAGEN PLANK **ISO** | « des adducteurs » |
 | I16_LUI.png | LE PLUS GROS FACTEUR · **SON IMPLICATION** | « c'est lui » |
@@ -109,7 +109,7 @@ Plans de 1 à 3 s, jamais plus de 3,5 s. Prendre les moments les plus lisibles
 | 09_ANTI_FLEXION | Zercher iso hold | Section 3 « l'arrondir » |
 | 10_ANTI_ROTATION | Pallof press (de face) | Section 3 « le tourner » |
 | 11_CROSSBODY_RDL | Crossbody RDL haltère | Section 6 « RDL à un bras » |
-| 12_BSS | Split squat bulgare lourd | Section 6 « split squat » |
+| 12_BSS | Split squat lourd | Section 6 « split squat » |
 | 13_SIDE_BEND | Side bend poulie | Section 6 « gainage latéral » |
 | 14_COPENHAGEN | Copenhagen plank | Section 6 « adducteurs » |
 | 15_VAL_ANALYSE | Val qui regarde une vidéo sur son téléphone | Section 7 |

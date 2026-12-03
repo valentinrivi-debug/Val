@@ -212,7 +212,7 @@ RÔLE."). Accord pour la nommer : OK.
 **Matteo** (accord pour le nommer) : grosses douleurs de dos (sorte de hernie), incapable de
 deadlifter en tradi. Réhab autour des fonctions du dos : anti-extension, anti-flexion, rotation,
 gainage général. Passage tradi → sumo (moins d'extension lombaire au départ, positions plus
-faciles à tenir, morphologie adaptée au sumo). Aujourd'hui : 2 deadlifts sumo/semaine tolérés,
+faciles à tenir, morphologie adaptée au sumo). Aujourd'hui (4 mois après les douleurs) : 2 deadlifts sumo/semaine tolérés,
 **220 kg**, plus grosse barre depuis le début du suivi. Très impliqué. Principal : cluster qui
 mène à un single en fin de bloc (bloc du 220 : S1 10x1 à 180, S2 8x1 à 195, S3 220 avec gros
 jumps). Secondaire : 3x3 + iso-yielding (positions de gainage). Pas encore de tradi ni de RDL

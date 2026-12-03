@@ -71,7 +71,7 @@ Sources de formation (14 PDF) : `content/ressources/`.
   `content/motion/common.js` (en-tête, graphique semaine par semaine, légende, textes).
   Fait : Lara, 7 séquences (`content/motion/lara/`, voix calée dans `script-voix.md`),
   format validé par Val. Kit montage ATHX bloc 2 (`content/motion/athx-bloc2/` : script validé,
-  14 incrustations PNG transparentes via `incrustation.html`, BRIEF_MONTAGE, zip) envoyé le 26/11.
+  14 incrustations PNG transparentes via `content/motion/incrustation.html` (gabarit partagé, 3 lignes max), BRIEF_MONTAGE, zip) envoyé le 26/11.
   Règle : chaque chose visible à l'écran doit être dite à l'oral
   (Val a fait ajouter "la charge monte chaque semaine").
 - **Vidéos dans Drive** : beaucoup de IMG_xxxx.mov sans nom, toutes > 10 Mo, donc
@@ -223,7 +223,7 @@ supprimer les compensations + augmenter la tolérance du bas du dos en le charge
 progressivement au lieu de le protéger ; activation Iso GHD + ramper / Jefferson curl tempo 3-0-3-0 ;
 jour OFF anti-flexion : dead bug, Zercher iso hold, Zercher Jefferson curl en position basse,
 fentes bulgares ; guide douleur 0-3 continue / 4-5 réduis / 6+ stop). PDF non versionné
-(données de santé d'un tiers). Orthographe du prénom sur le PDF : Matthéo. Réel « analyse d'athlète » prévu le 03/12.
+(données de santé d'un tiers). Orthographe du prénom sur le PDF : Matthéo. Réel « analyse d'athlète » : script + kit de montage (`content/motion/matheo/`, 20 incrustations, brief) le 03/12.
 
 **Val lui-même** : blessure au dos sur un deadlift (surcharge sacrum/lombaire), plus
 d'un an à un an et demi pour revenir, causée par une progression trop rapide (trop de

@@ -209,7 +209,7 @@ Taper : on retire des séries mais on garde l'intensité, sinon elle se décondi
 Script Yap green screen écrit le 18/11 (hook "4 BENCHS PAR SEMAINE. AUCUN N'A LE MÊME
 RÔLE."). Accord pour la nommer : OK.
 
-**Matteo** (accord pour le nommer) : grosses douleurs de dos (sorte de hernie), incapable de
+**Matheo** (orthographe confirmée par Val ; accord pour le nommer ; kinés 2Ksport cités avec accord de Val ; vidéo de son tradi « avant » dispo) : grosses douleurs de dos (sorte de hernie), incapable de
 deadlifter en tradi. Réhab autour des fonctions du dos : anti-extension, anti-flexion, rotation,
 gainage général. Passage tradi → sumo (moins d'extension lombaire au départ, positions plus
 faciles à tenir, morphologie adaptée au sumo). Aujourd'hui (4 mois après les douleurs) : 2 deadlifts sumo/semaine tolérés,

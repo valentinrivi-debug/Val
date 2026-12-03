@@ -218,8 +218,12 @@ mène à un single en fin de bloc (bloc du 220 : S1 10x1 à 180, S2 8x1 à 195, 
 jumps). Secondaire : 3x3 + iso-yielding (positions de gainage). Pas encore de tradi ni de RDL
 barre ; hinge via crossbody RDL haltère (hinge + rotation + neutralité). Réhab/préhab : BSS lourd
 top set + back-off (déficit de force entre les jambes), side bend poulie, Copenhagen plank iso
-(adducteurs, car 2 sumos/semaine), iso + dynamique. + un exercice spécifique avec les kinés
-(détails à venir de Val). Réel « analyse d'athlète » prévu le 03/12.
+(adducteurs, car 2 sumos/semaine), iso + dynamique. + réhab des kinés (cabinet 2Ksport, programme du 28/09/2026 « douleur lombaire » :
+supprimer les compensations + augmenter la tolérance du bas du dos en le chargeant
+progressivement au lieu de le protéger ; activation Iso GHD + ramper / Jefferson curl tempo 3-0-3-0 ;
+jour OFF anti-flexion : dead bug, Zercher iso hold, Zercher Jefferson curl en position basse,
+fentes bulgares ; guide douleur 0-3 continue / 4-5 réduis / 6+ stop). PDF non versionné
+(données de santé d'un tiers). Orthographe du prénom sur le PDF : Matthéo. Réel « analyse d'athlète » prévu le 03/12.
 
 **Val lui-même** : blessure au dos sur un deadlift (surcharge sacrum/lombaire), plus
 d'un an à un an et demi pour revenir, causée par une progression trop rapide (trop de

@@ -282,6 +282,11 @@ volume, de fréquence, d'intensité). Origine de sa philosophie santé + long te
 - **Psycho / threads** : syndrome de l'imposteur du lifteur intermédiaire, le contrôle
   comme refuge (brouillon écrit), la dépendance à la sensation de "forcer", le coach
   qui ne doit pas rassurer en permanence, le coach miroir plutôt que sauveur.
+- **Yap discours intérieur / comparaison** (04/12, compte rendu fait, script à écrire) : analogie
+  de Val « ton volume hebdo de négativité > ton volume de séries de bench » ; le discours
+  intérieur est une technique qui s'entraîne (repérer = retour vidéo, remplacer = nouveau cue,
+  répéter, commencer sur les séances faciles). Val n'a PAS lu *Chasing Excellence* (Bergeron) :
+  ne pas citer le livre comme source. Pas de faux chiffre (« 60 000 pensées/jour »).
 - Carrousel du cas Louis (famille L'Histoire).
 - **Format "objection"** (sans clones, inspiré d'un autre créateur) : objection → réponse
   courte → insistance ("mais…") → recadrage en une phrase → etc. Val le veut un peu plus

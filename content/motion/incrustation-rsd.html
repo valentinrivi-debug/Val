@@ -1,0 +1,21 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><style>
+@font-face{font-family:PO;src:url("fonts/passion-one-latin-900-normal.woff2")}
+@font-face{font-family:PO7;src:url("fonts/passion-one-latin-700-normal.woff2")}
+html,body{margin:0;background:transparent}
+#s{position:relative;width:1080px;height:1920px;background-size:cover}
+#box{position:absolute;left:60px;right:60px;text-align:center}
+.l{font:var(--fs,104px)/1.0 PO;color:#E3E3E0;text-shadow:0 4px 24px rgba(0,0,0,.55);letter-spacing:.5px;margin:6px 0}
+.y{display:inline-block;background:var(--pc,#E3E3E0);color:#0D0D0D;padding:2px 26px 8px;border-radius:999px;transform:rotate(-3deg);text-shadow:none;margin:6px 4px;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.k{display:flex;align-items:center;justify-content:center;gap:14px;font:46px PO7;color:#E3E3E0;letter-spacing:3px;margin-bottom:12px;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.k img{height:60px}
+</style></head><body><div id="s"><div id="box"></div></div>
+<script>
+const p=new URLSearchParams(location.search),box=document.getElementById('box'),s=document.getElementById('s');
+if(p.get('bg'))s.style.backgroundImage=`url(${p.get('bg')})`;
+box.style.top=(p.get('top')||'300')+'px';
+if(p.get('pc'))box.style.setProperty('--pc',p.get('pc'));
+const fmt=t=>t.replace(/\*(.+?)\*/g,'<span class="y">$1</span>');
+let h=p.get('k')?`<div class="k"><img src="../ressources/visuels/rsd-symbole.png">${p.get('k')}</div>`:'';
+['l1','l2','l3'].forEach((k,i)=>{if(p.get(k))h+=`<div class="l" style="${p.get('s'+(i+1))?'--fs:'+p.get('s'+(i+1))+'px':''}">${fmt(p.get(k))}</div>`});
+box.innerHTML=h;
+</script></body></html>

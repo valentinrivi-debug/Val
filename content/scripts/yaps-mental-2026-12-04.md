@@ -37,3 +37,17 @@ Alternatives : TU NOURRIS QUELQUE CHOSE SANS LE SAVOIR / CE QUE TU TE DIS FINIT 
 9. Chute : « Les deux boules grossissent pareil. À toi de choisir laquelle tu nourris. »
 Question en commentaire : Ta dernière séance ratée, t'en as fait quoi ?
 Note : nuance volontaire (pas de « attirer le positif » ni de « ne jamais voir le négatif ») pour éviter la pensée positive toxique et le ton développement personnel.
+
+## Yap 4 — 8 clés pour sortir de la comparaison (liste, écrit le 05/12)
+Hook texte (tout le long en haut de l'écran) : 8 CLÉS POUR SORTIR DE LA COMPARAISON
+Démarrage direct sur la clé 1, sans intro. Incrustation numérotée à chaque clé (1/8 … 8/8).
+1. « Un : change ta définition de la victoire. Une bonne compète, c'est pas battre quelqu'un, c'est avoir exécuté ton plan à fond. » [1/8 · REDÉFINIS LA VICTOIRE]
+2. « Deux : contrôle les contrôlables. Entraînement, nutrition, sommeil, récup, mental. Le total des autres n'en fait pas partie. » [2/8 · CONTRÔLE LES CONTRÔLABLES]
+3. « Trois : concentre-toi sur ta réponse. Tu ne choisis ni la séance ratée, ni le résultat. Seulement ce que tu en fais. » [3/8 · ÉVÉNEMENT + RÉPONSE = RÉSULTAT]
+4. « Quatre : reste dans le présent. Te comparer, c'est vivre dans le passé ou dans le futur. Ta barre, elle, est maintenant. » [4/8 · UNE BARRE À LA FOIS]
+5. « Cinq : mesure-toi à toi. Ton seul repère, c'est toi il y a un an. » [5/8 · TOI VS TOI D'IL Y A 1 AN]
+6. « Six : reste humble. Un ego qui a besoin d'être devant les autres casse au premier mauvais jour. » [6/8 · HUMILITÉ > EGO]
+7. « Sept : corrige ton discours intérieur. "Il est plus fort que moi" devient "qu'est-ce que je peux apprendre de lui ?" » [7/8 · REMPLACE LA PHRASE]
+8. « Huit : fais de l'échec un carburant. Une compète ratée, c'est pas une preuve que t'es nul. C'est le point de départ de la suivante. » [8/8 · ÉCHEC = CARBURANT]
+Fin : « Laquelle tu dois bosser en premier ? Dis-le-moi en commentaire. »
+Note : reprend le Yap 1 (comparaison) en format liste → n'en publier qu'un, ou les espacer d'au moins 2 semaines.

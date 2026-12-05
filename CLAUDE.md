@@ -287,6 +287,8 @@ volume, de fréquence, d'intensité). Origine de sa philosophie santé + long te
   intérieur est une technique qui s'entraîne (repérer = retour vidéo, remplacer = nouveau cue,
   répéter, commencer sur les séances faciles). Val n'a PAS lu *Chasing Excellence* (Bergeron) :
   ne pas citer le livre comme source. Pas de faux chiffre (« 60 000 pensées/jour »).
+  + Yap 3 « boule de neige » (version modifiée par Val) et Yap 4 « 8 clés pour sortir de la
+  comparaison » (liste) : kits de montage dans `content/motion/yaps-mental/` (05/12).
 - Carrousel du cas Louis (famille L'Histoire).
 - **Format "objection"** (sans clones, inspiré d'un autre créateur) : objection → réponse
   courte → insistance ("mais…") → recadrage en une phrase → etc. Val le veut un peu plus

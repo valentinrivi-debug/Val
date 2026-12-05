@@ -23,20 +23,20 @@ Hook texte : TON EXERCICE LE PLUS ENTRAÎNÉ N'EST PAS LE BENCH.
 7. Chute : « Ton discours intérieur, c'est une technique. Et une technique, ça s'entraîne. »
 Question en commentaire : C'est quoi la phrase que tu te répètes le plus en séance ?
 
-## Yap 3 — L'effet boule de neige (idée et image de Val)
-Hook texte : UNE PENSÉE NÉGATIVE NE RESTE JAMAIS PETITE.
-Alternatives : TU NOURRIS QUELQUE CHOSE SANS LE SAVOIR / CE QUE TU TE DIS FINIT TOUJOURS PAR SE VOIR
+## Yap 3 — « L'effet boule de neige » (version validée par Val)
+Hook texte (0 à 3 s) : UNE PENSÉE NÉGATIVE NE RESTE JAMAIS PETITE.
+
 1. « Une pensée négative, au début, c'est une toute petite boule. "J'ai raté ma séance." Rien de grave. »
-2. « Mais si tu la nourris, elle grossit. Elle tourne en boucle dans ta tête. Et un jour, elle sort : tu le dis à voix haute. "Je suis nul au bench." » [PENSÉE → PAROLE]
-3. « Et ce que tu dis, tu finis par le faire. Tu baisses les charges, tu coupes tes séances, tu lâches. » [PAROLE → ACTES]
-4. « C'est un effet boule de neige. Et la bonne nouvelle, c'est qu'il marche exactement pareil dans l'autre sens. » [EFFET BOULE DE NEIGE ⇄]
-5. « Attention, être positif, c'est pas faire semblant que tout va bien. Une blessure, c'est une blessure. Une compète ratée, ça fait mal. » [POSITIF ≠ FAIRE SEMBLANT]
-6. « Être positif, c'est se demander : "OK, c'est arrivé. Qu'est-ce que j'en fais ?" Tu ne choisis pas ce qui t'arrive. Tu choisis ce que tu en fais. » [QU'EST-CE QUE J'EN FAIS ?]
-7. (Optionnel) « Ma blessure au dos m'a coûté plus d'un an. C'est aussi elle qui m'a appris à programmer pour durer. »
-8. « Une séance ratée devient une info. Une douleur devient un signal pour adapter. Une compète loupée devient le point de départ de la suivante. » [RATÉ → INFO · DOULEUR → SIGNAL · ÉCHEC → POINT DE DÉPART]
+2. « Mais si tu la nourris, elle grossit. Elle tourne en boucle dans ta tête. Et un jour, elle sort : tu le dis à voix haute. "Je suis nul au bench." »
+3. « Et ce que tu dis, tu finis par le faire. Les pensées deviennent des mots, les mots des actes, et les actes décident de ton destin. Une phrase comme "Il est plus fort que moi" se travaille comme un mouvement technique. »
+4. « C'est un effet boule de neige. Et la bonne nouvelle, c'est qu'il marche exactement pareil dans l'autre sens. »
+5. « Attention, être positif, c'est pas faire semblant que tout va bien. Une blessure, c'est une blessure. Une compète ratée, ça fait mal. »
+6. « Être positif, c'est se demander : "OK, c'est arrivé. Qu'est-ce que j'en fais ?" Tu ne choisis pas ce qui t'arrive. Tu choisis ce que tu en fais. »
+7. (Optionnel) « Ma blessure au dos m'a coûté plus d'un an. C'est aussi elle qui m'a appris à mieux m'entraîner pour durer. »
+8. « Une séance ratée devient une info. Une douleur devient un signal pour adapter. Une compète loupée devient le point de départ de la suivante. »
 9. Chute : « Les deux boules grossissent pareil. À toi de choisir laquelle tu nourris. »
-Question en commentaire : Ta dernière séance ratée, t'en as fait quoi ?
-Note : nuance volontaire (pas de « attirer le positif » ni de « ne jamais voir le négatif ») pour éviter la pensée positive toxique et le ton développement personnel.
+
+Légende : Une pensée négative ne reste jamais petite. Ta dernière séance ratée, t'en as fait quoi ? 👇
 
 ## Yap 4 — 8 clés pour sortir de la comparaison (liste, écrit le 05/12)
 Hook texte (tout le long en haut de l'écran) : 8 CLÉS POUR SORTIR DE LA COMPARAISON

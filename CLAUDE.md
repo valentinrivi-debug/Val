@@ -72,6 +72,9 @@ Sources de formation (14 PDF) : `content/ressources/`.
   Fait : Lara, 7 séquences (`content/motion/lara/`, voix calée dans `script-voix.md`),
   format validé par Val. Kit montage ATHX bloc 2 (`content/motion/athx-bloc2/` : script validé,
   14 incrustations PNG transparentes via `content/motion/incrustation.html` (gabarit partagé, 3 lignes max), BRIEF_MONTAGE, zip) envoyé le 26/11.
+  DA des incrustations : on GARDE l'actuelle (cartouche noire, Anton, mot jaune). Le 05/12, Val a
+  refusé les alternatives (éditorial serif, texte Insta natif, machine à écrire, feutre, DA logo RSD
+  en Passion One) : ne pas reproposer de changement de DA sans qu'il le demande.
   Règle : chaque chose visible à l'écran doit être dite à l'oral
   (Val a fait ajouter "la charge monte chaque semaine").
 - **Vidéos dans Drive** : beaucoup de IMG_xxxx.mov sans nom, toutes > 10 Mo, donc

@@ -1,0 +1,39 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><style>
+@font-face{font-family:IS;src:url("fonts/instrument-serif-latin-400-normal.woff2")}
+@font-face{font-family:IS;font-style:italic;src:url("fonts/instrument-serif-latin-400-italic.woff2")}
+@font-face{font-family:CP;src:url("fonts/courier-prime-latin-700-normal.woff2")}
+@font-face{font-family:PM;src:url("fonts/permanent-marker-latin-400-normal.woff2")}
+@font-face{font-family:I8;src:url("fonts/inter-latin-800-normal.woff2")}
+@font-face{font-family:I7;src:url("fonts/inter-latin-700-normal.woff2")}
+html,body{margin:0;background:transparent}
+#s{position:relative;width:1080px;height:1920px;background-size:cover}
+.blk{position:absolute;left:0;right:0;text-align:center}
+/* A editorial */
+.A .t{font:96px/1.02 IS;color:#FAF4E6;text-shadow:0 4px 30px rgba(0,0,0,.55);padding:0 70px}
+.A .t .y{font-style:italic;color:#FFDE32}
+.A .k{font:26px I7;letter-spacing:8px;color:#FAF4E6;opacity:.8;margin-bottom:14px;text-transform:uppercase}
+/* B insta natif */
+.B .t{font:62px/1.5 I8;color:#0D0D0D;padding:0 80px}
+.B .t span.l{background:#FAF4E6;padding:4px 18px;border-radius:14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.B .t .y{background:#FFDE32;padding:0 8px;border-radius:8px}
+.B .k{display:inline-block;font:24px I7;letter-spacing:4px;color:#FAF4E6;background:rgba(13,13,13,.7);padding:6px 14px;border-radius:8px;margin-bottom:14px}
+/* C typewriter strip */
+.C .t{display:inline-block;font:58px/1.25 CP;color:#151515;background:#F1EBDD;padding:22px 34px;transform:rotate(-1.6deg);box-shadow:0 10px 30px rgba(0,0,0,.45);max-width:900px}
+.C .t .y{background:linear-gradient(transparent 55%,#FFDE32 55%,#FFDE32 92%,transparent 92%)}
+.C .k{font:26px CP;color:#FAF4E6;letter-spacing:3px;margin-bottom:16px}
+/* D marker */
+.D .t{font:72px/1.15 I8;color:#FAF4E6;text-shadow:0 3px 18px rgba(0,0,0,.6);padding:0 70px;text-transform:uppercase;letter-spacing:-1px}
+.D .t .y{font:92px/1 PM;color:#FFDE32;text-transform:none;position:relative;display:inline-block;transform:rotate(-3deg)}
+.D .t .y:after{content:"";position:absolute;left:-6px;right:-6px;bottom:-10px;height:9px;background:#FFDE32;border-radius:9px;transform:rotate(-1.5deg)}
+.D .k{font:26px PM;color:#FAF4E6;margin-bottom:10px}
+</style></head><body><div id="s"></div><script>
+const p=new URLSearchParams(location.search),S=p.get('st'),s=document.getElementById('s');
+if(p.get('bg'))s.style.backgroundImage=`url(${p.get('bg')})`;
+const fmt=t=>t.replace(/\*(.+?)\*/g,'<span class="y">$1</span>');
+function blk(top,k,lines){const d=document.createElement('div');d.className='blk '+S;d.style.top=top+'px';
+ let h=k?`<div class="k">${k}</div>`:'';
+ if(S==='B')h+=`<div class="t">${lines.map(l=>`<span class="l">${fmt(l)}</span>`).join('<br>')}</div>`;
+ else h+=`<div class="t">${lines.map(fmt).join('<br>')}</div>`;
+ d.innerHTML=h;s.appendChild(d);}
+const sets=JSON.parse(p.get('b'));sets.forEach(b=>blk(b[0],b[1],b[2]));
+</script></body></html>

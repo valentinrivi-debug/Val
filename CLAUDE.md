@@ -335,6 +335,7 @@ volume, de fréquence, d'intensité). Origine de sa philosophie santé + long te
 
 ## Déjà produit ou publié (ne pas refaire)
 
+- Carrousel tweet « biais du survivant » (V1 écrite le 06/12, `content/carrousels/`, angle à ajuster).
 - Carrousel tweet « adaptation hédonique » (écrit le 01/12, `content/carrousels/`), 1er d'une
   série psycho/socio (autres sujets proposés : biais du survivant, effet nouveau départ pour
   mi-décembre, Dunning-Kruger, aversion à la perte, coût irrécupérable, Goodhart, paradoxe du choix…).

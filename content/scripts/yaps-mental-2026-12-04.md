@@ -51,3 +51,16 @@ Démarrage direct sur la clé 1, sans intro. Incrustation numérotée à chaque 
 8. « Huit : fais de l'échec un carburant. Une compète ratée, c'est pas une preuve que t'es nul. C'est le point de départ de la suivante. » [8/8 · ÉCHEC = CARBURANT]
 Fin : « Laquelle tu dois bosser en premier ? Dis-le-moi en commentaire. »
 Note : reprend le Yap 1 (comparaison) en format liste → n'en publier qu'un, ou les espacer d'au moins 2 semaines.
+
+## Yap 5 — Le biais du survivant (V1, écrit le 06/12, angle à ajuster avec Val)
+Hook texte : CE QUE TU VOIS SUR INSTA NE T'APPREND RIEN.
+Alternatives : TU NE VOIS QUE CEUX QUI ONT TENU / LE PROGRAMME DES CHAMPIONS A AUSSI CASSÉ DES GENS
+1. « Pendant la Seconde Guerre mondiale, l'armée étudie les avions qui reviennent criblés de balles. Réflexe : renforcer là où il y a des impacts. » [AVIONS QUI REVIENNENT]
+2. « Sauf qu'un statisticien dit l'inverse : il faut renforcer là où il n'y a aucun trou. Parce que les avions touchés à ces endroits-là… ne sont jamais revenus. » [RENFORCE LÀ OÙ IL N'Y A PAS DE TROUS]
+3. « Ça s'appelle le biais du survivant. On tire des leçons uniquement de ceux qui sont encore là. » [BIAIS DU SURVIVANT]
+4. « Sur Insta, c'est exactement pareil. Tu vois le gars qui s'entraîne à l'échec six fois par semaine, et qui est énorme. » [6 SÉANCES · À L'ÉCHEC · ÉNORME]
+5. « Tu ne vois pas les cent autres qui ont fait pareil, et qui se sont blessés ou qui ont arrêté. Eux, ils ne postent plus. » [LES 100 AUTRES : BLESSÉS · ARRÊTÉS]
+6. (Optionnel) « J'en fais partie : je me suis cassé le dos en progressant trop vite. Pendant plus d'un an, j'étais l'avion qui n'est pas revenu. »
+7. « Alors avant de copier un programme, pose-toi une question : combien de gens ont fait la même chose, et ne sont plus là pour en parler ? » [COMBIEN NE SONT PLUS LÀ ?]
+8. Chute : « Copie ceux qui durent. Pas ceux qui brillent. »
+Question en commentaire : T'as déjà copié le programme d'un athlète Insta ? Ça a donné quoi ?

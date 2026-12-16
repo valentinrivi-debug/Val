@@ -417,6 +417,9 @@ volume, de fréquence, d'intensité). Origine de sa philosophie santé + long te
    **Tâche planifiée « Story du jour pour Val »** (trig_01LdK3NYXJDSLVYxLmdF2wYp) : chaque jour
    à 7 h 47 (Paris), nouvelle session + notif push ; suit `content/stories/plan-hebdo.md` et
    tient `content/stories/journal.md` (anti-répétition). Sans connecteurs (Canva/Drive).
+   16/12 : Val ne veut que 2-3 CTA par semaine ; le reste = vie + « CTA cachés » (montrer son travail).
+   Fichiers : `content/stories/banque-cta.md` (10 CTA 1 slide), `content/stories/idees-cta-caches.md`.
+   Le rappel tournait bien mais n'écrivait jamais dans le journal (aucune entrée après le 30/11).
 
 1. **Analyser la vidéo record (poignet bench)** : elle est dans le dossier Drive CLAUDE
    mais fait 58 Mo. Il faut une version < 10 Mo + le texte du script, puis en faire la

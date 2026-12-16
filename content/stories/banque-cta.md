@@ -11,4 +11,4 @@ Objectif : au moins 1 de ces stories par jour, en 1re position. Les reprendre en
 7. Janvier : « Tu comptes reprendre sérieusement en janvier ? Commence lundi, avec un plan. J'ouvre [X] places. COACHING en DM. »
 8. Coulisses : (capture du Google Sheet d'un athlète, prénom masqué) « Ça, c'est une semaine de suivi. Chaque séance a un rôle. Tu veux la tienne ? COACHING. »
 9. Question directe : « Question honnête : qu'est-ce qui t'empêche de progresser en ce moment ? Réponds-moi ici. » (+ sticker réponse, puis relance en DM)
-10. Réassurance : « Tu crois que t'es pas assez fort pour avoir un coach ? Mes athlètes vont de 60 à 320 kg au deadlift. COACHING en DM. »
+10. Réassurance : « Tu crois que t'es pas assez fort pour avoir un coach ? Mes athlètes ont commencé entre 80 et 265 kg au deadlift. Le plus fort tire aujourd'hui 320. COACHING en DM. »

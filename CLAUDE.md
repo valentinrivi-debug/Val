@@ -338,6 +338,7 @@ volume, de fréquence, d'intensité). Origine de sa philosophie santé + long te
 
 ## Déjà produit ou publié (ne pas refaire)
 
+- Carrousel tweet « prophétie autoréalisatrice » (écrit le 20/12, `content/carrousels/`, pour le soir même).
 - Carrousel tweet « effet nouveau départ » (écrit le 11/12, `content/carrousels/`, à publier ~15/12 pour préparer les ventes de janvier).
 - Carrousel tweet « biais du survivant » (V1 écrite le 06/12, `content/carrousels/`, angle à ajuster).
 - Carrousel tweet « adaptation hédonique » (écrit le 01/12, `content/carrousels/`), 1er d'une

@@ -420,6 +420,8 @@ volume, de fréquence, d'intensité). Origine de sa philosophie santé + long te
    16/12 : Val ne veut que 2-3 CTA par semaine ; le reste = vie + « CTA cachés » (montrer son travail).
    Fichiers : `content/stories/banque-cta.md` (10 CTA 1 slide), `content/stories/idees-cta-caches.md`.
    Le rappel tournait bien mais n'écrivait jamais dans le journal (aucune entrée après le 30/11).
+   20/12 : rappel renommé « Stories du jour pour Val », message court : CTA (banque) le mardi, jeudi,
+   dimanche ; les autres jours, 1 CTA caché + 1 story de vie formulés en déclencheurs.
 
 1. **Analyser la vidéo record (poignet bench)** : elle est dans le dossier Drive CLAUDE
    mais fait 58 Mo. Il faut une version < 10 Mo + le texte du script, puis en faire la

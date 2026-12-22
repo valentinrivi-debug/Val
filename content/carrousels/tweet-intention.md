@@ -18,7 +18,7 @@ Question en commentaire : Toi, tu t'actives à partir de quelle barre ?
 ## V2 — 8 slides, angle « tout le bloc, pas seulement le top set de fin de bloc » (22/12, demandé par Val)
 S1 : Tu t'actives vraiment quand arrive le top set de fin de bloc. / Le problème, c'est que ton bloc a commencé quatre semaines plus tôt.
 S2 : À technique égale, deux athlètes peuvent progresser à des vitesses complètement différentes. / Et la différence se joue sur les charges que tout le monde trouve faciles.
-S3 : Beaucoup vivent leur bloc en deux temps : / les premières semaines « pour rien », puis la fin de bloc où il faut se mettre à 200.
+S3 : Beaucoup vivent leur bloc en deux temps : / des premières semaines jugées faciles et acquises, faites en pilote automatique. Puis une fin de bloc où, d'un coup, tout compte.
 S4 : Sauf que ton ancrage, ta mise en tension, ton bracing, ta routine… / ça s'entraîne à chaque rep. Dès la semaine 1, même sur une charge que tu maîtrises.
 S5 : Si tu fais ta routine à moitié sur une charge facile, tu l'apprends à moitié. / Et c'est cette version-là qui ressort le jour où la barre est lourde.
 S6 : Mettre de l'intention, ce n'est pas forcer à chaque série. / C'est traiter ta charge de semaine 1 avec le même sérieux que ton top set : même placement, même tension, même routine.

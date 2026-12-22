@@ -23,5 +23,5 @@ S4 : Sauf que ton ancrage, ta mise en tension, ton bracing, ta routine… / ça 
 S5 : Si tu fais ta routine à moitié sur une charge facile, tu l'apprends à moitié. / Et c'est cette version-là qui ressort le jour où la barre est lourde.
 S6 : Mettre de l'intention, ce n'est pas forcer à chaque série. / C'est traiter ta charge de semaine 1 avec le même sérieux que ton top set : même placement, même tension, même routine.
 S7 : Le plus gros accélérateur de progression, ce n'est pas une méthode. / C'est la capacité à répéter cette intention, série après série, semaine après semaine.
-S8 : Ton bloc ne se gagne pas sur le top set. / Il se gagne sur toutes les barres qui le précèdent.
+S8 : Ton top set de fin de bloc ne fait que révéler / ce que tu as construit dès la semaine 1.
 Question en commentaire : Toi, tu t'actives à partir de quelle semaine de ton bloc ?

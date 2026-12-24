@@ -27,7 +27,7 @@ précédent ou on le remplace par un autre plan de la même séquence.
 ## 3. LA TIMELINE (repère : caler sur la voix réelle)
 | Temps | Voix (début de phrase) | Plans | Incrustation |
 |---|---|---|---|
-| 0 – 2,5 s | (début de la voix) | 00_HOOK_SINGLE_SQUAT | 00_HOOK (titre de la série : PRÉPA ATHX · LE POWERLIFTER QUI VOULAIT COURIR) |
+| 0 – 2,5 s | (début de la voix) | 00_HOOK_SINGLE_SQUAT | 00_HOOK (titre de la série : DU POWER À L'ATHX · ÉPISODE 1) |
 | 1. Problème | « Le 4 janvier, je refais l'ATHX… » | 01 salle → 02 montre/calendrier | — |
 | 2. Backstory | « Depuis le début de la prépa, je suis descendu à 85 kilos… » | 03 balance (sur « 85 kilos ») → 04 run | I1_85KG |
 | 3. Tentative | « Sur le dernier bloc, le deadlift montait bien… » | 05 deadlift → 06 chargement barre | I2_DEADLIFT_240 (sur « le deadlift montait bien ») |

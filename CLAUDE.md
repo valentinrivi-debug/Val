@@ -254,7 +254,7 @@ volume, de fréquence, d'intensité). Origine de sa philosophie santé + long te
   toujours très bien ; semaine 2 : séance très dure (force l'après-midi + run et ski le soir).
   Objectifs simulation : plus de 3000 m au ski ; nouvelle stratégie : skier fort dès le départ (~85 %)
   et tenir, au lieu de skier pour récupérer comme la dernière fois ; run visé à 4 min/km. Fêtes à gérer.
-  Série de vidéos prépa ATHX : nom/hook « PRÉPA ATHX · LE POWERLIFTER QUI VOULAIT COURIR » (24/12) ;
+  Série de vidéos prépa ATHX : nom signature « DU POWER À L'ATHX », numéroté par épisode (ép. 1 = vlog du 24/12) ;
   vlog partie 1 publié le 24/12 (kit `content/motion/vlog-athx-p1/`), partie 2 = simulation du 4 janvier.
 
 ## Idées en réserve (pas encore produites)

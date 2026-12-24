@@ -244,6 +244,16 @@ volume, de fréquence, d'intensité). Origine de sa philosophie santé + long te
   overhead douloureux à chaque réception (déficit de mobilité scapula droite) ; prise
   élargie + beaucoup d'exos spécifiques à l'échauffement → ça va mieux, mais volume et
   intensité à doser finement sinon ça s'enflamme : c'est LE gros chantier de la prépa. WOD CrossFit le lundi jusqu'à mi-décembre.
+- **Point au 24/12/2026** : bloc précédent : squat, triplé prévu fini en single, bien plus dur
+  que prévu, grosses erreurs techniques → électrochoc, il pense avoir perdu trop de poids (objectif :
+  faire remonter) ; jeté raté à 100, PR à 95 ; deadlift PR 240 en triplé ; run et ski en progrès.
+  Bloc actuel (se termine par une simulation complète d'ATHX, prévue le lundi 4 janvier 2027) :
+  retour au schéma de référence avec son coach (pin squat 2x2 + back-off high bar squat 2x5) → buste
+  bien plus fort, moins de dégradation technique ; WOD CrossFit retiré → grand dorsal beaucoup moins
+  contraint au lock du jeté, mais toujours du mal à emboîter et à avoir une fente solide ; deadlift
+  toujours très bien ; semaine 2 : séance très dure (force l'après-midi + run et ski le soir).
+  Objectifs simulation : plus de 3000 m au ski ; nouvelle stratégie : skier fort dès le départ (~85 %)
+  et tenir, au lieu de skier pour récupérer comme la dernière fois ; run visé à 4 min/km. Fêtes à gérer.
 
 ## Idées en réserve (pas encore produites)
 

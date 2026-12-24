@@ -27,7 +27,7 @@ précédent ou on le remplace par un autre plan de la même séquence.
 ## 3. LA TIMELINE (repère : caler sur la voix réelle)
 | Temps | Voix (début de phrase) | Plans | Incrustation |
 |---|---|---|---|
-| 0 – 2,5 s | (début de la voix) | 00_HOOK_SINGLE_SQUAT | 00_HOOK |
+| 0 – 2,5 s | (début de la voix) | 00_HOOK_SINGLE_SQUAT | 00_HOOK (titre de la série : PRÉPA ATHX · LE POWERLIFTER QUI VOULAIT COURIR) |
 | 1. Problème | « Le 4 janvier, je refais l'ATHX… » | 01 salle → 02 montre/calendrier | — |
 | 2. Backstory | « Depuis le début de la prépa, je suis descendu à 85 kilos… » | 03 balance (sur « 85 kilos ») → 04 run | I1_85KG |
 | 3. Tentative | « Sur le dernier bloc, le deadlift montait bien… » | 05 deadlift → 06 chargement barre | I2_DEADLIFT_240 (optionnelle, voir §4) |
@@ -60,7 +60,7 @@ Règle d'or : **ce qu'on voit correspond à ce que Val dit à cet instant.**
 1080 × 1920, 30 i/s, H.264, 12-16 Mbit/s, AAC 320 kbit/s → `05_EXPORT/VLOG_ATHX_P1_FINAL.mp4`.
 
 ## 7. CHECKLIST
-- [ ] Le hook (single qui cale + texte) est là dès la 1re image.
+- [ ] Le hook (single qui cale + titre de la série) est là dès la 1re image.
 - [ ] Un plan ≈ toutes les secondes, aucun plan figé.
 - [ ] Le son réel du single et du jeté raté est audible.
 - [ ] I2 retirée si Val ne l'a pas validée.

@@ -30,7 +30,7 @@ précédent ou on le remplace par un autre plan de la même séquence.
 | 0 – 2,5 s | (début de la voix) | 00_HOOK_SINGLE_SQUAT | 00_HOOK (titre de la série : PRÉPA ATHX · LE POWERLIFTER QUI VOULAIT COURIR) |
 | 1. Problème | « Le 4 janvier, je refais l'ATHX… » | 01 salle → 02 montre/calendrier | — |
 | 2. Backstory | « Depuis le début de la prépa, je suis descendu à 85 kilos… » | 03 balance (sur « 85 kilos ») → 04 run | I1_85KG |
-| 3. Tentative | « Sur le dernier bloc, le deadlift montait bien… » | 05 deadlift → 06 chargement barre | I2_DEADLIFT_240 (optionnelle, voir §4) |
+| 3. Tentative | « Sur le dernier bloc, le deadlift montait bien… » | 05 deadlift → 06 chargement barre | I2_DEADLIFT_240 (sur « le deadlift montait bien ») |
 | 4. Échec | « J'ai fini sur un single… » | 07 single squat → 08 jeté raté | — |
 | 5. Déclic | « Là, j'ai compris que j'avais perdu trop de poids… » | 09 programme → 10 coach | I3_PROGRAMME |
 | 6. Percée | « Mon buste tient enfin au squat… » | 11 pin squat → 12 réception jeté → 13 SkiErg | — |
@@ -42,8 +42,7 @@ Règle d'or : **ce qu'on voit correspond à ce que Val dit à cet instant.**
 - Posées en plein cadre, sans redimensionner. Cartouche en haut (y ≈ 260-560).
 - Apparition sur le mot déclencheur, petit « pop » (90 % → 100 % en 6 images).
 - Une seule à la fois.
-- **I2 (3 × 240 KG)** : la voix ne dit pas « 240 ». Règle de Val : tout ce qui est à l'écran
-  doit être dit. Ne la mettre que si Val valide, sinon la retirer.
+- **I2 (3 × 240 KG)** : validée par Val, à garder, sur « le deadlift montait bien ».
 
 ## 5. MONTAGE ET SON
 - Poser la voix en premier, puis les clips par-dessus, puis couper au rythme des phrases.
@@ -63,5 +62,5 @@ Règle d'or : **ce qu'on voit correspond à ce que Val dit à cet instant.**
 - [ ] Le hook (single qui cale + titre de la série) est là dès la 1re image.
 - [ ] Un plan ≈ toutes les secondes, aucun plan figé.
 - [ ] Le son réel du single et du jeté raté est audible.
-- [ ] I2 retirée si Val ne l'a pas validée.
+- [ ] I2 (3 × 240 KG) bien présente sur le deadlift.
 - [ ] Dernier plan : Val face caméra + « RÉSULTAT LE 4 JANVIER ».
